@@ -1,0 +1,19 @@
+# license, visit http://creativecommons.org/licenses/by-sa/3.0/[33m (Status: 403)[0m [Size: 1060]
+images              [36m (Status: 301)[0m [Size: 340][34m [--> http://10.129.95.192/images/][0m
+Images              [36m (Status: 301)[0m [Size: 340][34m [--> http://10.129.95.192/Images/][0m
+examples            [31m (Status: 503)[0m [Size: 1060]
+licenses            [33m (Status: 403)[0m [Size: 1205]
+IMAGES              [36m (Status: 301)[0m [Size: 340][34m [--> http://10.129.95.192/IMAGES/][0m
+*checkout*          [33m (Status: 403)[0m [Size: 1046]
+phpmyadmin          [33m (Status: 403)[0m [Size: 1205]
+webalizer           [33m (Status: 403)[0m [Size: 1046]
+*docroot*           [33m (Status: 403)[0m [Size: 1046]
+*                   [33m (Status: 403)[0m [Size: 1046]
+con                 [33m (Status: 403)[0m [Size: 1046]
+**http%3a           [33m (Status: 403)[0m [Size: 1046]
+*http%3A            [33m (Status: 403)[0m [Size: 1046]
+aux                 [33m (Status: 403)[0m [Size: 1046]
+**http%3A           [33m (Status: 403)[0m [Size: 1046]
+**http%3A%2F%2Fwww  [33m (Status: 403)[0m [Size: 1046]
+server-status       [33m (Status: 403)[0m [Size: 1205]
+devinmoore*         [33m (Status: 403)[0m [Size: 1046]
